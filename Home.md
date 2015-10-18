@@ -72,3 +72,27 @@ A partir de ce fichier, nous pouvons produire des différents types de fichiers 
 Chaque rapport est capable d’utiliser une database comme source de données et peut accepter une seule requête. Mais, nous avons la possibilité de produire des sous rapports.
 Le rapport peut être composé d’un texte, d’un tableau, des images, des graphes etc…
 
+Le rapport est composé de 9 parties jusque iReport 2.0.1, 10 au-delà, que nous allons détailler.
+Ces parties sont:
+
+•	Background : l'arrière-plan du rapport (logo, etc ...)
+
+•	Title (Titre)
+
+•	PageHeader (en-tête de page)
+
+•	ColumnHeader (en-tête de colonne)
+
+•	Detail (corps du rapport)
+
+•	ColumnFooter (pied de colonne)
+
+•	PageFooter (pied de page)
+
+•	LastPageFooter (pied de la dernière page)
+
+•	Summary 
+
+•	No-Data (depuis 2.02) : Ce qui sera affiché sur demande quand la requête SQL (par exemple) ne renvoie rien
+
+
